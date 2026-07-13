@@ -2,7 +2,8 @@
 
 **Título:** Criação de projeto com dados válidos
 
-**Pré-condições:** * O sistema deve estar acessível.
+**Pré-condições:** 
+* O sistema deve estar acessível.
 * O servidor responsável deve existir e possuir o perfil de coordenador (`ROLE_COORDENADOR`).
 
 **Dados:**
