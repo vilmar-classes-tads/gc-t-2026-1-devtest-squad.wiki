@@ -2,7 +2,8 @@
 
 **Título:** Impedir criação de edital com datas nulas
 
-**Pré-condições:** * O sistema deve estar acessível.
+**Pré-condições:** 
+* O sistema deve estar acessível.
 * O usuário executando a ação deve ser um administrador (`ROLE_ADMIN`).
 
 **Dados:**
