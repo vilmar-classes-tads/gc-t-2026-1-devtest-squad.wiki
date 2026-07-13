@@ -2,7 +2,8 @@
 
 **Título:** Impedir criação de edital por usuário comum (Sem permissão)
 
-**Pré-condições:** * O sistema deve estar acessível.
+**Pré-condições:** 
+* O sistema deve estar acessível.
 * O usuário logado deve ser um servidor comum (sem o perfil `ROLE_ADMIN`).
 
 **Dados:**
