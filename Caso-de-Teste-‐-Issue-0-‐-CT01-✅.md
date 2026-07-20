@@ -1,4 +1,4 @@
-**ID:** CT-01 ✅
+**ID:** CT-01 
 
 **Título:** Tentativa de cadastro de servidor com dados válidos (Verificação de criptografia e perfis)
 
