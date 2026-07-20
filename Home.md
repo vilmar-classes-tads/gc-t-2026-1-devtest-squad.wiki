@@ -7,3 +7,8 @@ Links diretos para os Casos de teste:
 6. [CT06 - Impedir criação de edital com datas inválidas/inconsistentes](https://github.com/vilmar-classes-tads/gc-t-2026-1-devtest-squad/wiki/Caso-de-Teste-%E2%80%90-CT06)
 7. [CT07 - Impedir criação de edital por usuário comum (Sem permissão)](https://github.com/vilmar-classes-tads/gc-t-2026-1-devtest-squad/wiki/Caso-de-Teste-%E2%80%90-CT07)
 8. [CT08 - Impedir criação de edital com datas nulas](https://github.com/vilmar-classes-tads/gc-t-2026-1-devtest-squad/wiki/Caso-de-Teste-%E2%80%90-CT08)
+9. [CT09 - Submissão de novo projeto com dados válidos](https://github.com/vilmar-classes-tads/gc-t-2026-1-devtest-squad/wiki/Caso-de-Teste-%E2%80%90-Issue-3-%E2%80%90-CT09)
+10. [CT10 - Tentativa de submissão de projeto sem selecionar nenhum ODS](https://github.com/vilmar-classes-tads/gc-t-2026-1-devtest-squad/wiki/Caso-de-Teste-%E2%80%90-Issue-3-%E2%80%90-CT10)
+11. [CT11 - Tentativa de submissão de projeto sem aceitar o Termo de Compromisso](https://github.com/vilmar-classes-tads/gc-t-2026-1-devtest-squad/wiki/Caso-de-Teste-%E2%80%90-Issue-3-%E2%80%90-CT11)
+12. [CT12 - Tentativa de submissão de projeto com campo obrigatório vazio (Título)](https://github.com/vilmar-classes-tads/gc-t-2026-1-devtest-squad/wiki/Caso-de-Teste-%E2%80%90-Issue-3-%E2%80%90-CT12)
+13. [CT13 - Edição de projeto com status "Rascunho"](https://github.com/vilmar-classes-tads/gc-t-2026-1-devtest-squad/wiki/Caso-de-Teste-%E2%80%90-Issue-3-%E2%80%90-CT13)
