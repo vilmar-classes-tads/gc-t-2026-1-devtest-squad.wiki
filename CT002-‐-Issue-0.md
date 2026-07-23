@@ -1,4 +1,4 @@
-#### CT-002 — Rejeitar nome completo vazio e solicitar novo valor
+### CT-002 — Rejeitar nome completo vazio e solicitar novo valor
 
 **ID:** CT-002
 
