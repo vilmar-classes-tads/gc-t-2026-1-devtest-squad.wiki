@@ -15,3 +15,5 @@ Base (Servidor), Senha = "senha123".
 | 1 | O usuário completa o cadastro informando a senha em texto plano "senha123". | Após `CadastroServidor.cadastrar()`, o atributo `senha` do objeto `Servidor` armazenado no repositório deve conter o hash SHA-256 da senha (gerado por `SenhaUtil.hash`), e não o valor "senha123" em texto plano. |
 
 **Status:** PENDENTE
+
+**Resultado Obtido / Observações:** _(a preencher após execução)_
