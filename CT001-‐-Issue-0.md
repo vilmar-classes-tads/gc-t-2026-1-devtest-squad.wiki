@@ -1,6 +1,4 @@
-### 1. Nome Completo
-
-#### CT-001 — Aceitar nome completo não vazio
+### CT-001 — Aceitar nome completo não vazio
 
 **ID:** CT-001
 
