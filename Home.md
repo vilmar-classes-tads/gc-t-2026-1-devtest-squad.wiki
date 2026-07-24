@@ -1,9 +1,9 @@
 # Caderno de Testes – Sistema de Editais IFPE
  
-**Projeto:** Sistema de Editais IFPE (`br.edu.ifpe.sistemaeditais`)  
-**Escopo:** Issue 1 (Cadastro de Servidor), Issue 2 (Gestão de Editais) e Issue 3 (Gestão de Projetos). Posteriormente será posta Issue 4 e 5.
-**Total de casos de teste:** 73  
-**Convenção de nomenclatura:** `CT-NNN`, numerados sequencialmente ao longo de todo o caderno.
+* Projeto: Sistema de Editais IFPE (`br.edu.ifpe.sistemaeditais`)  
+* Escopo: Issue 1 (Cadastro de Servidor), Issue 2 (Gestão de Editais) e Issue 3 (Gestão de Projetos). Posteriormente será posta Issue 4 e 5.  
+* Total de casos de teste: 73  
+* Convenção de nomenclatura: `CT-NNN`, numerados sequencialmente ao longo de todo o caderno.
  
 ## Como usar este caderno
  
