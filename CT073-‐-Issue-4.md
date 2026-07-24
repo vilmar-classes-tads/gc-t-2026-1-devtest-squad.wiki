@@ -1,6 +1,6 @@
-### CT-006 — Rejeitar membro com CPF inválido
+### CT-073 — Rejeitar membro com CPF inválido
 
-**ID:** CT-006
+**ID:** CT-073
 
 **Título:** Rejeitar membro com CPF inválido
 
