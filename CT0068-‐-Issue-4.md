@@ -1,6 +1,6 @@
-### CT-001 — Adicionar membro com dados válidos
+### CT-0068 — Adicionar membro com dados válidos
 
-**ID:** CT-001
+**ID:** CT-0068
 
 **Título:** Adicionar membro com dados válidos
 
