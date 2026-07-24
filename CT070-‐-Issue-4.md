@@ -1,6 +1,6 @@
-### CT-003 — Adicionar plano de trabalho dentro do limite permitido
+### CT-070 — Adicionar plano de trabalho dentro do limite permitido
 
-**ID:** CT-003
+**ID:** CT-070
 
 **Título:** Adicionar plano de trabalho dentro do limite permitido
 
