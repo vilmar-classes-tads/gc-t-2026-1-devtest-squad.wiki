@@ -1,6 +1,6 @@
-### CT-002 — Remover membro da equipe
+### CT-069 — Remover membro da equipe
 
-**ID:** CT-002
+**ID:** CT-069
 
 **Título:** Remover membro da equipe
 
