@@ -1,6 +1,6 @@
-### CT-005 — Rejeitar adição acima do limite de planos
+### CT-072 — Rejeitar adição acima do limite de planos
 
-**ID:** CT-005
+**ID:** CT-072
 
 **Título:** Rejeitar adição acima do limite de planos
 
