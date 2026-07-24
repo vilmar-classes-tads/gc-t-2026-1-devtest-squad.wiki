@@ -1,6 +1,6 @@
-### CT-004 — Permitir cadastro até o limite de 4 planos
+### CT-071 — Permitir cadastro até o limite de 4 planos
 
-**ID:** CT-004
+**ID:** CT-071
 
 **Título:** Permitir cadastro até o limite de 4 planos
 
