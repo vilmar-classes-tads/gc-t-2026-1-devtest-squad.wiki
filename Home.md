@@ -156,3 +156,28 @@ Para reduzir repetição, os casos de teste abaixo fazem referência às seguint
 | CT-071 | 1. Adição de Membro | Aceitar membro com CPF válido e único | PENDENTE |
 | CT-072 | 1. Adição de Membro | Rejeitar adição de membro com CPF já cadastrado | PENDENTE |
 | CT-073 | 4. Listagem | Listar membros da equipe com sucesso | PENDENTE |
+
+### Issue 4 – Listagem de Projetos para Perfis Administrativos (20 Casos)
+
+| ID | Seção | Título | Status |
+| :--- | :--- | :--- | :--- |
+| CT-074 | 1. Controle de Acesso e Visibilidade | Admin Geral visualiza todos os projetos sem restrição | PENDENTE |
+| CT-075 | 1. Controle de Acesso e Visibilidade | Gestor/Diretor visualiza apenas projetos do próprio Campus | PENDENTE |
+| CT-076 | 1. Controle de Acesso e Visibilidade | Gestor/Diretor não visualiza projetos de outros Campi | PENDENTE |
+| CT-077 | 1. Controle de Acesso e Visibilidade | Gestor/Diretor visualiza apenas status pertinentes à sua etapa | PENDENTE |
+| CT-078 | 1. Controle de Acesso e Visibilidade | Rejeitar acesso a projeto de outro Campus via manipulação de URL (IDOR) | PENDENTE |
+| CT-079 | 1. Controle de Acesso e Visibilidade | Rejeitar acesso de perfil sem permissão administrativa | PENDENTE |
+| CT-080 | 2. Filtros - Admin Geral | Filtrar projetos por Edital | PENDENTE |
+| CT-081 | 2. Filtros - Admin Geral | Filtrar projetos por Campus | PENDENTE |
+| CT-082 | 2. Filtros - Admin Geral | Filtrar projetos por Área | PENDENTE |
+| CT-083 | 2. Filtros - Admin Geral | Filtrar projetos por Status | PENDENTE |
+| CT-084 | 2. Filtros - Admin Geral | Filtrar projetos combinando múltiplos critérios | PENDENTE |
+| CT-085 | 2. Filtros - Admin Geral | Retornar lista vazia para combinação de filtros sem resultado | PENDENTE |
+| CT-086 | 2. Filtros - Admin Geral | Limpar filtros aplicados | PENDENTE |
+| CT-087 | 3. Filtros - Gestor/Diretor | Ocultar/travar filtro de Campus para Gestor/Diretor | PENDENTE |
+| CT-088 | 3. Filtros - Gestor/Diretor | Restringir opções do filtro de Status à etapa do Gestor/Diretor | PENDENTE |
+| CT-089 | 4. Download de Arquivos | Admin Geral baixa anexo de projeto do qual não é dono | PENDENTE |
+| CT-090 | 4. Download de Arquivos | Gestor/Diretor baixa anexo e plano de projeto do seu Campus sem ser dono | PENDENTE |
+| CT-091 | 4. Download de Arquivos | Rejeitar download de arquivo de projeto fora do escopo via manipulação de URL (IDOR) | PENDENTE |
+| CT-092 | 4. Download de Arquivos | Desabilitar botão de download quando projeto não possui arquivo | PENDENTE |
+| CT-093 | 5. Estado Vazio | Exibir lista vazia para Gestor sem projetos no escopo | PENDENTE |
