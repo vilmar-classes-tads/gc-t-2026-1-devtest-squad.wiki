@@ -84,6 +84,12 @@ Para reduzir repetição, os casos de teste abaixo fazem referência às seguint
 | CT-014 | 7. Titulação | Aceitar seleção de titulação válida | ✅ FEITO |
 | CT-015 | 8. Sexo | Aceitar valores válidos do Enum Sexo (incluindo OUTRO) | ✅ FEITO |
 | CT-016 | 9. Opcionais | Armazenar corretamente Nome Social, Link Lattes e Telefone quando preenchidos | ✅ FEITO |
+| CT-017 | 9. Opcionais | Aceitar campos opcionais vazios e prosseguir sem erro | PENDENTE |
+| CT-018 | Fluxo Geral | Cadastro completo com todos os campos obrigatórios exibe sucesso | PENDENTE |
+| CT-019 | Fluxo Geral | Atribuir os perfis ROLE_COORDENADOR e ROLE_AVALIADOR automaticamente | PENDENTE |
+| CT-020 | Retenção | Retenção de dados preenchidos ao ocorrer erro em campo subsequente | PENDENTE |
+| CT-021 | Autenticação | Login com e-mail e senha correta autentica o recém-cadastrado | PENDENTE |
+| CT-022 | Autenticação | Login com senha incorreta deve falhar | PENDENTE |
 
 ### Issue 1 – Gestão de Editais (21 Casos)
 
