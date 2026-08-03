@@ -67,29 +67,23 @@ Para reduzir repetição, os casos de teste abaixo fazem referência às seguint
 
 | ID | Seção | Título | Status |
 | :--- | :--- | :--- | :--- |
-| CT-000 | 1. Nome Completo | Aceitar nome completo não vazio | PENDENTE |
-| CT-001 | 1. Nome Completo | Rejeitar nome completo vazio e solicitar novo valor | PENDENTE |
-| CT-002 | 2. CPF | Aceitar CPF válido com exatamente 11 dígitos numéricos | PENDENTE |
-| CT-003 | 2. CPF | Rejeitar CPF em formato inválido (tamanho diferente / letras / caracteres especiais) | PENDENTE |
-| CT-004 | 2. CPF | Rejeitar CPF já cadastrado e exibir mensagem clara | PENDENTE |
-| CT-005 | 3. E-mail | Aceitar e-mail institucional válido no formato usuario@dominio.com | PENDENTE |
-| CT-006 | 3. E-mail | Rejeitar e-mail em formato inválido (sem @, sem domínio ou sem TLD) | PENDENTE |
-| CT-007 | 3. E-mail | Rejeitar e-mail já cadastrado e exibir mensagem clara | PENDENTE |
-| CT-008 | 4. Senha | Rejeitar senha com menos de 6 caracteres ou vazia | PENDENTE |
-| CT-009 | 4. Senha | Armazenar a senha em hash no repositório, não em texto plano | PENDENTE |
-| CT-010 | 4. Senha | Permitir login posterior usando a senha original após hashing | PENDENTE |
-| CT-011 | 5. Campus | Aceitar seleção de campus igual a um valor do Enum Campus | PENDENTE |
-| CT-012 | 5. Campus | Rejeitar campus inválido e solicitar nova escolha | PENDENTE |
-| CT-013 | 6. Área Formação | Aceitar seleção de área de formação válida | PENDENTE |
-| CT-014 | 7. Titulação | Aceitar seleção de titulação válida | PENDENTE |
-| CT-015 | 8. Sexo | Aceitar valores válidos do Enum Sexo (incluindo OUTRO) | PENDENTE |
-| CT-016 | 9. Opcionais | Armazenar corretamente Nome Social, Link Lattes e Telefone quando preenchidos | PENDENTE |
-| CT-017 | 9. Opcionais | Aceitar campos opcionais vazios e prosseguir sem erro | PENDENTE |
-| CT-018 | Fluxo Geral | Cadastro completo com todos os campos obrigatórios exibe sucesso | PENDENTE |
-| CT-019 | Fluxo Geral | Atribuir os perfis ROLE_COORDENADOR e ROLE_AVALIADOR automaticamente | PENDENTE |
-| CT-020 | Retenção | Retenção de dados preenchidos ao ocorrer erro em campo subsequente | PENDENTE |
-| CT-021 | Autenticação | Login com e-mail e senha correta autentica o recém-cadastrado | PENDENTE |
-| CT-022 | Autenticação | Login com senha incorreta deve falhar | PENDENTE |
+| CT-000 | 1. Nome Completo | Aceitar nome completo não vazio | ✅ FEITO |
+| CT-001 | 1. Nome Completo | Rejeitar nome completo vazio e solicitar novo valor | ❌ ERRO |
+| CT-002 | 2. CPF | Aceitar CPF válido com exatamente 11 dígitos numéricos | ✅ FEITO |
+| CT-003 | 2. CPF | Rejeitar CPF em formato inválido (tamanho diferente / letras / caracteres especiais) | ✅ FEITO |
+| CT-004 | 2. CPF | Rejeitar CPF já cadastrado e exibir mensagem clara | ✅ FEITO |
+| CT-005 | 3. E-mail | Aceitar e-mail institucional válido no formato usuario@dominio.com | ✅ FEITO |
+| CT-006 | 3. E-mail | Rejeitar e-mail em formato inválido (sem @, sem domínio ou sem TLD) | ✅ FEITO |
+| CT-007 | 3. E-mail | Rejeitar e-mail já cadastrado e exibir mensagem clara | ✅ FEITO |
+| CT-008 | 4. Senha | Rejeitar senha com menos de 6 caracteres ou vazia | ✅ FEITO |
+| CT-009 | 4. Senha | Armazenar a senha em hash no repositório, não em texto plano | ✅ FEITO |
+| CT-010 | 4. Senha | Permitir login posterior usando a senha original após hashing | ✅ FEITO |
+| CT-011 | 5. Campus | Aceitar seleção de campus igual a um valor do Enum Campus | ✅ FEITO |
+| CT-012 | 5. Campus | Rejeitar campus inválido e solicitar nova escolha | ✅ FEITO |
+| CT-013 | 6. Área Formação | Aceitar seleção de área de formação válida | ✅ FEITO |
+| CT-014 | 7. Titulação | Aceitar seleção de titulação válida | ✅ FEITO |
+| CT-015 | 8. Sexo | Aceitar valores válidos do Enum Sexo (incluindo OUTRO) | ✅ FEITO |
+| CT-016 | 9. Opcionais | Armazenar corretamente Nome Social, Link Lattes e Telefone quando preenchidos | ✅ FEITO |
 
 ### Issue 1 – Gestão de Editais (21 Casos)
 
