@@ -105,27 +105,27 @@ Para reduzir repetição, os casos de teste abaixo fazem referência às seguint
 | CT-030 | Cronograma | Rejeitar edital onde Data Início Submissão > Data Fim Submissão | PENDENTE |
 | CT-031 | Cronograma | Rejeitar edital onde Data Início Avaliação > Data Fim Avaliação | PENDENTE |
 | CT-032 | Cronograma | Rejeitar edital onde Data Fim Submissão > Data Início Avaliação | PENDENTE |
-| CT-033 | Cadastro Edital | Cadastrar novo edital com dados e cronograma válidos | PENDENTE |
-| CT-034 | Cadastro Edital | Cadastro de edital sem permissão ROLE_ADMIN deve ser rejeitado | PENDENTE |
-| CT-035 | Edição Edital | Editar edital existente alterando campos mutáveis com sucesso | PENDENTE |
-| CT-036 | Edição Edital | Tentar editar edital inexistente no repositório deve falhar | PENDENTE |
-| CT-037 | Edição Edital | Rejeitar edição de edital que viole as regras de cronograma | PENDENTE |
-| CT-038 | Edição Edital | Edição de edital sem permissão ROLE_ADMIN deve ser rejeitada | PENDENTE |
-| CT-039 | Listagem | Listar editais na área administrativa com dados cadastrados | PENDENTE |
-| CT-040 | Listagem | Exibir mensagem adequada na listagem quando repositório estiver vazio | PENDENTE |
-| CT-041 | Listagem | Listagem administrativa sem perfil ROLE_ADMIN deve ser rejeitada | PENDENTE |
-| CT-042 | Listagem | Garantir imutabilidade da lista de editais retornada pelo serviço | PENDENTE |
-| CT-043 | Interface CLI | Exibição condicional de opções do menu baseada no perfil do usuário logado | PENDENTE |
+| CT-033 | Cadastro Edital | Cadastrar novo edital com dados e cronograma válidos | ✅ FEITO |
+| CT-034 | Cadastro Edital | Cadastro de edital sem permissão ROLE_ADMIN deve ser rejeitado | ✅ FEITO |
+| CT-035 | Edição Edital | Editar edital existente alterando campos mutáveis com sucesso | ✅ FEITO |
+| CT-036 | Edição Edital | Tentar editar edital inexistente no repositório deve falhar | ✅ FEITO |
+| CT-037 | Edição Edital | Rejeitar edição de edital que viole as regras de cronograma | ✅ FEITO |
+| CT-038 | Edição Edital | Edição de edital sem permissão ROLE_ADMIN deve ser rejeitada | ✅ FEITO |
+| CT-039 | Listagem | Listar editais na área administrativa com dados cadastrados | ✅ FEITO |
+| CT-040 | Listagem | Exibir mensagem adequada na listagem quando repositório estiver vazio | ✅ FEITO |
+| CT-041 | Listagem | Listagem administrativa sem perfil ROLE_ADMIN deve ser rejeitada | ✅ FEITO |
+| CT-042 | Listagem | Garantir imutabilidade da lista de editais retornada pelo serviço | ✅ FEITO |
+| CT-043 | Interface CLI | Exibição condicional de opções do menu baseada no perfil do usuário logado | ✅ FEITO |
 
 ### Issue 3 – Gestão de Projetos (21 Casos)
 
 | ID | Seção | Título | Status |
 | :--- | :--- | :--- | :--- |
-| CT-044 | 1. Título | Aceitar título válido e rejeitar valor em branco | PENDENTE |
-| CT-045 | 2. Resumo | Aceitar resumo válido e rejeitar valor em branco | PENDENTE |
-| CT-046 | 3. Palavras-chave | Aceitar e armazenar texto livre informado em Palavras-chave | PENDENTE |
-| CT-047 | 4. Público-alvo | Aceitar público-alvo válido e rejeitar valor em branco | PENDENTE |
-| CT-048 | 5. Área Temática | Aceitar valores do Enum AreaTematica e rejeitar inválidos | PENDENTE |
+| CT-044 | 1. Título | Aceitar título válido e rejeitar valor em branco | ✅ FEITO |
+| CT-045 | 2. Resumo | Aceitar resumo válido e rejeitar valor em branco | ✅ FEITO |
+| CT-046 | 3. Palavras-chave | Aceitar e armazenar texto livre informado em Palavras-chave | ✅ FEITO |
+| CT-047 | 4. Público-alvo | Aceitar público-alvo válido e rejeitar valor em branco | ✅ FEITO |
+| CT-048 | 5. Área Temática | Aceitar valores do Enum AreaTematica e rejeitar inválidos | ✅ FEITO |
 | CT-049 | 6. Campus | Aceitar valores do Enum Campus na submissão de projetos | PENDENTE |
 | CT-050 | 7. ODS | Aceitar e converter lista com múltiplos ODS selecionados | PENDENTE |
 | CT-051 | 7. ODS | Aceitar submissão com seleção de ODS vazia ("0") | PENDENTE |
