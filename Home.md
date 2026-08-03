@@ -63,7 +63,7 @@ Para reduzir repetição, os casos de teste abaixo fazem referência às seguint
 
 ## Índice de Casos de Teste e Status
 
-### Issue 0 – Cadastro de Servidor (23 Casos)
+### Issue 1 – Cadastro de Servidor (23 Casos)
 
 | ID | Seção | Título | Status |
 | :--- | :--- | :--- | :--- |
@@ -91,7 +91,7 @@ Para reduzir repetição, os casos de teste abaixo fazem referência às seguint
 | CT-021 | Autenticação | Login com e-mail e senha correta autentica o recém-cadastrado | PENDENTE |
 | CT-022 | Autenticação | Login com senha incorreta deve falhar | PENDENTE |
 
-### Issue 1 – Gestão de Editais (21 Casos)
+### Issue 2 – Gestão de Editais (21 Casos)
 
 | ID | Seção | Título | Status |
 | :--- | :--- | :--- | :--- |
@@ -117,7 +117,7 @@ Para reduzir repetição, os casos de teste abaixo fazem referência às seguint
 | CT-042 | Listagem | Garantir imutabilidade da lista de editais retornada pelo serviço | PENDENTE |
 | CT-043 | Interface CLI | Exibição condicional de opções do menu baseada no perfil do usuário logado | PENDENTE |
 
-### Issue 2 – Gestão de Projetos (21 Casos)
+### Issue 3 – Gestão de Projetos (21 Casos)
 
 | ID | Seção | Título | Status |
 | :--- | :--- | :--- | :--- |
@@ -143,7 +143,7 @@ Para reduzir repetição, os casos de teste abaixo fazem referência às seguint
 | CT-063 | 15. Listagem Geral | Permitir ao Administrador (ROLE_ADMIN) listar todos os projetos do sistema | PENDENTE |
 | CT-064 | 15. Listagem Geral | Rejeitar acesso à listagem geral para coordenadores sem perfil de Admin | PENDENTE |
 
-### Issue 3 – Gestão de Membros e Planos de Trabalho (9 Casos)
+### Issue 4 – Gestão de Membros e Planos de Trabalho (9 Casos)
 
 | ID | Seção | Título | Status |
 | :--- | :--- | :--- | :--- |
@@ -157,7 +157,7 @@ Para reduzir repetição, os casos de teste abaixo fazem referência às seguint
 | CT-072 | 1. Adição de Membro | Rejeitar adição de membro com CPF já cadastrado | PENDENTE |
 | CT-073 | 4. Listagem | Listar membros da equipe com sucesso | PENDENTE |
 
-### Issue 4 – Listagem de Projetos para Perfis Administrativos (20 Casos)
+### Issue 5 – Listagem de Projetos para Perfis Administrativos (20 Casos)
 
 | ID | Seção | Título | Status |
 | :--- | :--- | :--- | :--- |
