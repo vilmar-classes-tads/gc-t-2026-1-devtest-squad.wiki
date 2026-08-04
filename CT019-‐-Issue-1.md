@@ -15,6 +15,6 @@ Base (Servidor), todos os campos obrigatórios preenchidos com dados válidos.
 | :--- | :--- | :--- |
 | 1 | O usuário preenche todos os campos obrigatórios do formulário com dados válidos e confirma o cadastro. | O sistema exibe a mensagem "Servidor cadastrado com sucesso!" no console. |
 
-**Status:** PENDENTE
+**Status:** FEITO
 
-**Resultado Obtido / Observações:** _(a preencher após execução)_
+**Resultado Obtido / Observações:** Resultado Esperado.
