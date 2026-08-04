@@ -14,6 +14,6 @@ Base (Edital), Número = "001/2026".
 | :--- | :--- | :--- |
 | 1 | O administrador preenche o campo Número com um valor não vazio. | O sistema aceita o valor e avança no formulário de cadastro do edital. |
 
-**Status:** PENDENTE
+**Status:** FEITO
 
-**Resultado Obtido / Observações:** _(a preencher após execução)_
+**Resultado Obtido / Observações:** Resultado Esperado.
