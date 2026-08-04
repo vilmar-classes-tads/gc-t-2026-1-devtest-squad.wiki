@@ -14,6 +14,6 @@ Base (Edital), exceto: Número = "" (vazio).
 | :--- | :--- | :--- |
 | 1 | O administrador pressiona Enter sem preencher o campo Número. | O sistema exibe "[ERRO] O número do edital é obrigatório." e solicita novamente o número. |
 
-**Status:** PENDENTE
+**Status:** FEITO
 
-**Resultado Obtido / Observações:** _(a preencher após execução)_
+**Resultado Obtido / Observações:** Resultado Esperado.
