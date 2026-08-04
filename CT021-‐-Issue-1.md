@@ -15,6 +15,6 @@ Base (Servidor), Nome Completo válido; CPF primeira tentativa inválido ("123")
 | 1 | O usuário informa Nome Completo válido e, em seguida, um CPF inválido. | O sistema solicita novamente o CPF sem exigir reentrada do Nome Completo. |
 | 2 | O usuário informa um CPF válido. | O cadastro prossegue normalmente, evidenciando que o Nome Completo não foi descartado. |
 
-**Status:** PENDENTE
+**Status:** FEITO
 
-**Resultado Obtido / Observações:** _(a preencher após execução)_
+**Resultado Obtido / Observações:** Resultado Esperado.
