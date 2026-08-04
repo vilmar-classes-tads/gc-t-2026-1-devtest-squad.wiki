@@ -14,6 +14,6 @@ Base (Servidor), Nome Social = "Maria Souza".
 | :--- | :--- | :--- |
 | 1 | O usuário preenche o campo Nome Social com um valor não vazio. | O sistema chama `setNomeSocial()` e armazena o valor informado no objeto `Servidor`. |
 
-**Status:** PENDENTE
+**Status:** FEITO
 
-**Resultado Obtido / Observações:** _(a preencher após execução)_
+**Resultado Obtido / Observações:** Resultado Esperado.
