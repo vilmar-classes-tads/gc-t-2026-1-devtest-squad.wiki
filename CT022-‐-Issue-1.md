@@ -14,6 +14,6 @@ E-mail = "maria.silva@ifpe.edu.br"; Senha = "senha123".
 | :--- | :--- | :--- |
 | 1 | O usuário seleciona a opção "2. Acessar o Sistema (Login)" e informa e-mail e senha corretos. | O sistema exibe "Autenticação realizada com sucesso!" e define o usuário como `usuarioLogado`. |
 
-**Status:** PENDENTE
+**Status:** FEITO
 
-**Resultado Obtido / Observações:** _(a preencher após execução)_
+**Resultado Obtido / Observações:** Resultado Esperado.
