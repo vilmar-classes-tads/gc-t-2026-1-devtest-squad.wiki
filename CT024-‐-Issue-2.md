@@ -14,6 +14,6 @@ Base (Edital), Título = "Edital de Fomento à Pesquisa 2026".
 | :--- | :--- | :--- |
 | 1 | O administrador preenche o campo Título com um valor não vazio. | O sistema aceita o valor e avança para o campo seguinte (Número). |
 
-**Status:** PENDENTE
+**Status:** FEITO
 
-**Resultado Obtido / Observações:** _(a preencher após execução)_
+**Resultado Obtido / Observações:** Resultado Esperado.
