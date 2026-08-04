@@ -15,6 +15,6 @@ Base (Edital), Número = "001/2026" (duplicado).
 | :--- | :--- | :--- |
 | 1 | O administrador tenta cadastrar um novo edital reutilizando um número já existente e confirma. | O `EditalService.criarEdital()` lança `IllegalArgumentException` com a mensagem "Já existe um edital cadastrado com este número.", exibida no CLI como "Erro ao salvar edital: Já existe um edital cadastrado com este número." |
 
-**Status:** PENDENTE
+**Status:** FEITO
 
-**Resultado Obtido / Observações:** _(a preencher após execução)_
+**Resultado Obtido / Observações:** Resultado Esperado.
