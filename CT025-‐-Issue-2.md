@@ -14,6 +14,6 @@ Base (Edital), exceto: Título = "" (vazio).
 | :--- | :--- | :--- |
 | 1 | O administrador pressiona Enter sem preencher o campo Título. | O sistema exibe "[ERRO] O título do edital é obrigatório." e solicita novamente o título. |
 
-**Status:** PENDENTE
+**Status:** FEITO
 
-**Resultado Obtido / Observações:** _(a preencher após execução)_
+**Resultado Obtido / Observações:** Resultado Esperado.
