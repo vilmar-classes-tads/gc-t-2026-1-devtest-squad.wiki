@@ -84,27 +84,27 @@ Para reduzir repetição, os casos de teste abaixo fazem referência às seguint
 | CT-014 | 7. Titulação | Aceitar seleção de titulação válida | ✅ FEITO |
 | CT-015 | 8. Sexo | Aceitar valores válidos do Enum Sexo (incluindo OUTRO) | ✅ FEITO |
 | CT-016 | 9. Opcionais | Armazenar corretamente Nome Social, Link Lattes e Telefone quando preenchidos | ✅ FEITO |
-| CT-017 | 9. Opcionais | Aceitar campos opcionais vazios e prosseguir sem erro | PENDENTE |
-| CT-018 | Fluxo Geral | Cadastro completo com todos os campos obrigatórios exibe sucesso | PENDENTE |
-| CT-019 | Fluxo Geral | Atribuir os perfis ROLE_COORDENADOR e ROLE_AVALIADOR automaticamente | PENDENTE |
-| CT-020 | Retenção | Retenção de dados preenchidos ao ocorrer erro em campo subsequente | PENDENTE |
-| CT-021 | Autenticação | Login com e-mail e senha correta autentica o recém-cadastrado | PENDENTE |
-| CT-022 | Autenticação | Login com senha incorreta deve falhar | PENDENTE |
+| CT-017 | 9. Opcionais | Aceitar campos opcionais vazios e prosseguir sem erro | ✅ FEITO |
+| CT-018 | Fluxo Geral | Cadastro completo com todos os campos obrigatórios exibe sucesso | ✅ FEITO |
+| CT-019 | Fluxo Geral | Atribuir os perfis ROLE_COORDENADOR e ROLE_AVALIADOR automaticamente | ✅ FEITO |
+| CT-020 | Retenção | Retenção de dados preenchidos ao ocorrer erro em campo subsequente | ✅ FEITO |
+| CT-021 | Autenticação | Login com e-mail e senha correta autentica o recém-cadastrado | ✅ FEITO |
+| CT-022 | Autenticação | Login com senha incorreta deve falhar | ✅ FEITO |
 
 ### Issue 2 – Gestão de Editais (21 Casos)
 
 | ID | Seção | Título | Status |
 | :--- | :--- | :--- | :--- |
-| CT-023 | 1. Título | Aceitar título não vazio | PENDENTE |
-| CT-024 | 1. Título | Rejeitar título vazio e exibir erro | PENDENTE |
-| CT-025 | 2. Número | Aceitar número não vazio no formato livre | PENDENTE |
-| CT-026 | 2. Número | Rejeitar número vazio e exibir erro | PENDENTE |
-| CT-027 | 2. Número | Validar duplicidade de número no cadastro e rejeitar se já existir | PENDENTE |
-| CT-028 | 3. Ano | Aceitar ano numérico válido e rejeitar vazios/não-numéricos | PENDENTE |
-| CT-029 | 4. Datas | Rejeitar datas vazias ou em formatos fora do padrão DD/MM/AAAA | PENDENTE |
-| CT-030 | Cronograma | Rejeitar edital onde Data Início Submissão > Data Fim Submissão | PENDENTE |
-| CT-031 | Cronograma | Rejeitar edital onde Data Início Avaliação > Data Fim Avaliação | PENDENTE |
-| CT-032 | Cronograma | Rejeitar edital onde Data Fim Submissão > Data Início Avaliação | PENDENTE |
+| CT-023 | 1. Título | Aceitar título não vazio | ✅ FEITO |
+| CT-024 | 1. Título | Rejeitar título vazio e exibir erro | ✅ FEITO |
+| CT-025 | 2. Número | Aceitar número não vazio no formato livre | ✅ FEITO |
+| CT-026 | 2. Número | Rejeitar número vazio e exibir erro | ✅ FEITO |
+| CT-027 | 2. Número | Validar duplicidade de número no cadastro e rejeitar se já existir | ✅ FEITO |
+| CT-028 | 3. Ano | Aceitar ano numérico válido e rejeitar vazios/não-numéricos | ✅ FEITO |
+| CT-029 | 4. Datas | Rejeitar datas vazias ou em formatos fora do padrão DD/MM/AAAA | ✅ FEITO |
+| CT-030 | Cronograma | Rejeitar edital onde Data Início Submissão > Data Fim Submissão | ✅ FEITO |
+| CT-031 | Cronograma | Rejeitar edital onde Data Início Avaliação > Data Fim Avaliação | ✅ FEITO |
+| CT-032 | Cronograma | Rejeitar edital onde Data Fim Submissão > Data Início Avaliação | ✅ FEITO |
 | CT-033 | Cadastro Edital | Cadastrar novo edital com dados e cronograma válidos | ✅ FEITO |
 | CT-034 | Cadastro Edital | Cadastro de edital sem permissão ROLE_ADMIN deve ser rejeitado | ✅ FEITO |
 | CT-035 | Edição Edital | Editar edital existente alterando campos mutáveis com sucesso | ✅ FEITO |
