@@ -14,6 +14,6 @@ Base (Servidor), Nome Social = "" (em branco).
 | :--- | :--- | :--- |
 | 1 | O usuário pressiona Enter sem preencher o campo Nome Social. | O sistema não invoca `setNomeSocial()` (mantendo o campo nulo) e conclui o cadastro sem erro. |
 
-**Status:** PENDENTE
+**Status:** FEITO
 
-**Resultado Obtido / Observações:** _(a preencher após execução)_
+**Resultado Obtido / Observações:** Resultado Esperado.
