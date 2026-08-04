@@ -14,6 +14,6 @@ Base (Edital), Ano = 2026.
 | :--- | :--- | :--- |
 | 1 | O administrador preenche o campo Ano com um valor numérico válido. | O sistema converte o valor via `Integer.parseInt()` e avança no formulário. |
 
-**Status:** PENDENTE
+**Status:** FEITO
 
-**Resultado Obtido / Observações:** _(a preencher após execução)_
+**Resultado Obtido / Observações:** Resultado Esperado.
