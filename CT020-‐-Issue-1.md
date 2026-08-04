@@ -15,6 +15,6 @@ Base (Servidor).
 | :--- | :--- | :--- |
 | 1 | O usuário conclui o cadastro com dados válidos. | O método `CadastroServidor.cadastrar()` adiciona automaticamente os perfis `ROLE_COORDENADOR` e `ROLE_AVALIADOR` à lista `perfis` do `Servidor`, sem exigir seleção manual. |
 
-**Status:** PENDENTE
+**Status:** FEITO
 
-**Resultado Obtido / Observações:** _(a preencher após execução)_
+**Resultado Obtido / Observações:** Resultado Esperado.
