@@ -14,6 +14,6 @@ E-mail = "maria.silva@ifpe.edu.br"; Senha = "senhaErrada" (incorreta).
 | :--- | :--- | :--- |
 | 1 | O usuário tenta login informando o e-mail correto e uma senha incorreta. | O sistema exibe "[ERRO] Usuário ou senha inválidos." e não autentica o usuário. |
 
-**Status:** PENDENTE
+**Status:** FEITO
 
-**Resultado Obtido / Observações:** _(a preencher após execução)_
+**Resultado Obtido / Observações:** Resultado Esperado.
