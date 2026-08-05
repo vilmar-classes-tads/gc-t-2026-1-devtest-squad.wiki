@@ -14,6 +14,6 @@ Base (Edital), exceto: Data Início Submissão = "" (vazia).
 | :--- | :--- | :--- |
 | 1 | O administrador pressiona Enter sem preencher a data. | O sistema exibe "[ERRO] Este campo de data é obrigatório e não pode ser vazio." e solicita novamente a data (método `lerData`). |
 
-**Status:** PENDENTE
+**Status:** FEITO
 
-**Resultado Obtido / Observações:** _(a preencher após execução)_
+**Resultado Obtido / Observações:** Resultado Esperado.
