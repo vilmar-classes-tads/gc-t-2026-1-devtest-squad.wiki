@@ -14,6 +14,6 @@ Base (Edital), exceto: Data Início Submissão = "2026-08-01" (formato ISO, inv�
 | :--- | :--- | :--- |
 | 1 | O administrador informa a data em um formato diferente de DD/MM/AAAA. | O sistema captura a `DateTimeParseException`, exibe "[ERRO] Formato inválido. Use o padrão DD/MM/AAAA." e solicita novamente a data. |
 
-**Status:** PENDENTE
+**Status:** FEITO
 
-**Resultado Obtido / Observações:** _(a preencher após execução)_
+**Resultado Obtido / Observações:** Resultado Esperado.
