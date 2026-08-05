@@ -14,6 +14,6 @@ Base (Edital), exceto: Ano = "abcd".
 | :--- | :--- | :--- |
 | 1 | O administrador informa um valor não numérico no campo Ano. | O sistema captura a `NumberFormatException`, exibe "[ERRO] Digite um ano válido com caracteres numéricos." e solicita novamente o ano. |
 
-**Status:** PENDENTE
+**Status:** FEITO
 
-**Resultado Obtido / Observações:** _(a preencher após execução)_
+**Resultado Obtido / Observações:** Resultado Esperado.
