@@ -126,22 +126,22 @@ Para reduzir repetição, os casos de teste abaixo fazem referência às seguint
 | CT-046 | 3. Palavras-chave | Aceitar e armazenar texto livre informado em Palavras-chave | ✅ FEITO |
 | CT-047 | 4. Público-alvo | Aceitar público-alvo válido e rejeitar valor em branco | ✅ FEITO |
 | CT-048 | 5. Área Temática | Aceitar valores do Enum AreaTematica e rejeitar inválidos | ✅ FEITO |
-| CT-049 | 6. Campus | Aceitar valores do Enum Campus na submissão de projetos | PENDENTE |
-| CT-050 | 7. ODS | Aceitar e converter lista com múltiplos ODS selecionados | PENDENTE |
-| CT-051 | 7. ODS | Aceitar submissão com seleção de ODS vazia ("0") | PENDENTE |
-| CT-052 | 8. Termo | Registrar e armazenar corretamente o aceite do Termo de Compromisso | PENDENTE |
-| CT-053 | 9. Criação | Permitir criação de projeto por usuário com perfil ROLE_COORDENADOR | PENDENTE |
-| CT-054 | 9. Criação | Rejeitar criação de projeto se o usuário não for coordenador | PENDENTE |
-| CT-055 | 9. Criação | Associar e salvar o projeto ao coordenador criador no repositório | PENDENTE |
-| CT-056 | 10. Edição | Permitir edição de todos os campos para projeto em status RASCUNHO | PENDENTE |
-| CT-057 | 11. Edição | Permitir edição de projeto enquanto estiver em status EM_CORRECAO | PENDENTE |
-| CT-058 | 12. Trava Status | Rejeitar tentativa de edição em projeto com status SUBMETIDO | PENDENTE |
-| CT-059 | 12. Trava Status | Rejeitar tentativa de edição em projeto com status APROVADO | PENDENTE |
-| CT-060 | 12. Trava Status | Rejeitar tentativa de edição em projeto com status REPROVADO | PENDENTE |
-| CT-061 | 13. Segurança | Rejeitar edição quando o solicitante não for o coordenador autor do projeto | PENDENTE |
-| CT-062 | 14. Listagem | Retornar apenas projetos pertencentes ao coordenador logado | PENDENTE |
-| CT-063 | 15. Listagem Geral | Permitir ao Administrador (ROLE_ADMIN) listar todos os projetos do sistema | PENDENTE |
-| CT-064 | 15. Listagem Geral | Rejeitar acesso à listagem geral para coordenadores sem perfil de Admin | PENDENTE |
+| CT-049 | 6. Campus | Aceitar valores do Enum Campus na submissão de projetos | ✅ FEITO |
+| CT-050 | 7. ODS | Aceitar e converter lista com múltiplos ODS selecionados | ✅ FEITO |
+| CT-051 | 7. ODS | Aceitar submissão com seleção de ODS vazia ("0") | ✅ FEITO |
+| CT-052 | 8. Termo | Registrar e armazenar corretamente o aceite do Termo de Compromisso | ✅ FEITO |
+| CT-053 | 9. Criação | Permitir criação de projeto por usuário com perfil ROLE_COORDENADOR | ✅ FEITO |
+| CT-054 | 9. Criação | Rejeitar criação de projeto se o usuário não for coordenador | ✅ FEITO |
+| CT-055 | 9. Criação | Associar e salvar o projeto ao coordenador criador no repositório | ✅ FEITO |
+| CT-056 | 10. Edição | Permitir edição de todos os campos para projeto em status RASCUNHO | ✅ FEITO |
+| CT-057 | 11. Edição | Permitir edição de projeto enquanto estiver em status EM_CORRECAO | ✅ FEITO |
+| CT-058 | 12. Trava Status | Rejeitar tentativa de edição em projeto com status SUBMETIDO | ✅ FEITO |
+| CT-059 | 12. Trava Status | Rejeitar tentativa de edição em projeto com status APROVADO | ✅ FEITO |
+| CT-060 | 12. Trava Status | Rejeitar tentativa de edição em projeto com status REPROVADO | ✅ FEITO |
+| CT-061 | 13. Segurança | Rejeitar edição quando o solicitante não for o coordenador autor do projeto | ✅ FEITO |
+| CT-062 | 14. Listagem | Retornar apenas projetos pertencentes ao coordenador logado | ✅ FEITO |
+| CT-063 | 15. Listagem Geral | Permitir ao Administrador (ROLE_ADMIN) listar todos os projetos do sistema | ✅ FEITO |
+| CT-064 | 15. Listagem Geral | Rejeitar acesso à listagem geral para coordenadores sem perfil de Admin | ✅ FEITO |
 
 ### Issue 4 – Gestão de Membros e Planos de Trabalho (9 Casos)
 
