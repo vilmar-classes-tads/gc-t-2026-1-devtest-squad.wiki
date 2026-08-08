@@ -68,7 +68,7 @@ Para reduzir repetição, os casos de teste abaixo fazem referência às seguint
 | ID | Seção | Título | Status |
 | :--- | :--- | :--- | :--- |
 | CT-000 | 1. Nome Completo | Aceitar nome completo não vazio | ✅ FEITO |
-| CT-001 | 1. Nome Completo | Rejeitar nome completo vazio e solicitar novo valor | ❌ ERRO |
+| CT-001 | 1. Nome Completo | Rejeitar nome completo vazio e solicitar novo valor | ✅ FEITO |
 | CT-002 | 2. CPF | Aceitar CPF válido com exatamente 11 dígitos numéricos | ✅ FEITO |
 | CT-003 | 2. CPF | Rejeitar CPF em formato inválido (tamanho diferente / letras / caracteres especiais) | ✅ FEITO |
 | CT-004 | 2. CPF | Rejeitar CPF já cadastrado e exibir mensagem clara | ✅ FEITO |
