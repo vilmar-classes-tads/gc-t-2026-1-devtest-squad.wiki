@@ -58,13 +58,9 @@ Para reduzir repetição, os casos de teste abaixo fazem referência às seguint
 * ODS Selecionados: [ODS 4 - Educação de Qualidade; ODS 9 - Indústria, Inovação e Infraestrutura]
 * Aceite do Termo de Compromisso: true
 * Coordenador: Servidor autenticado com perfil ROLE_COORDENADOR
-
 ---
-
 ## Índice de Casos de Teste e Status
-
 ### Issue 1 – Cadastro de Servidor (23 Casos)
-
 | ID | Seção | Título | Status |
 | :--- | :--- | :--- | :--- |
 | CT-000 | 1. Nome Completo | Aceitar nome completo não vazio | ✅ FEITO |
@@ -90,9 +86,7 @@ Para reduzir repetição, os casos de teste abaixo fazem referência às seguint
 | CT-020 | Retenção | Retenção de dados preenchidos ao ocorrer erro em campo subsequente | ✅ FEITO |
 | CT-021 | Autenticação | Login com e-mail e senha correta autentica o recém-cadastrado | ✅ FEITO |
 | CT-022 | Autenticação | Login com senha incorreta deve falhar | ✅ FEITO |
-
 ### Issue 2 – Gestão de Editais (21 Casos)
-
 | ID | Seção | Título | Status |
 | :--- | :--- | :--- | :--- |
 | CT-023 | 1. Título | Aceitar título não vazio | ✅ FEITO |
@@ -116,9 +110,7 @@ Para reduzir repetição, os casos de teste abaixo fazem referência às seguint
 | CT-041 | Listagem | Listagem administrativa sem perfil ROLE_ADMIN deve ser rejeitada | ✅ FEITO |
 | CT-042 | Listagem | Garantir imutabilidade da lista de editais retornada pelo serviço | ✅ FEITO |
 | CT-043 | Interface CLI | Exibição condicional de opções do menu baseada no perfil do usuário logado | ✅ FEITO |
-
 ### Issue 3 – Gestão de Projetos (21 Casos)
-
 | ID | Seção | Título | Status |
 | :--- | :--- | :--- | :--- |
 | CT-044 | 1. Título | Aceitar título válido e rejeitar valor em branco | ✅ FEITO |
@@ -142,42 +134,38 @@ Para reduzir repetição, os casos de teste abaixo fazem referência às seguint
 | CT-062 | 14. Listagem | Retornar apenas projetos pertencentes ao coordenador logado | ✅ FEITO |
 | CT-063 | 15. Listagem Geral | Permitir ao Administrador (ROLE_ADMIN) listar todos os projetos do sistema | ✅ FEITO |
 | CT-064 | 15. Listagem Geral | Rejeitar acesso à listagem geral para coordenadores sem perfil de Admin | ✅ FEITO |
-
 ### Issue 4 – Gestão de Membros e Planos de Trabalho (9 Casos)
-
 | ID | Seção | Título | Status |
 | :--- | :--- | :--- | :--- |
-| CT-065 | 1. Adição de Membro | Adicionar membro com dados válidos | PENDENTE |
-| CT-066 | 2. Remoção de Membro | Remover membro da equipe | PENDENTE |
-| CT-067 | 3. Planos de Trabalho | Adicionar plano de trabalho dentro do limite permitido | PENDENTE |
-| CT-068 | 3. Planos de Trabalho | Permitir cadastro até o limite de 4 planos | PENDENTE |
-| CT-069 | 3. Planos de Trabalho | Rejeitar adição acima do limite de planos | PENDENTE |
-| CT-070 | 1. Adição de Membro | Rejeitar membro com CPF inválido | PENDENTE |
-| CT-071 | 1. Adição de Membro | Aceitar membro com CPF válido e único | PENDENTE |
-| CT-072 | 1. Adição de Membro | Rejeitar adição de membro com CPF já cadastrado | PENDENTE |
-| CT-073 | 4. Listagem | Listar membros da equipe com sucesso | PENDENTE |
-
+| CT-065 | 1. Adição de Membro | Adicionar membro com dados válidos | ✅ FEITO |
+| CT-066 | 2. Remoção de Membro | Remover membro da equipe | ✅ FEITO |
+| CT-067 | 3. Planos de Trabalho | Adicionar plano de trabalho dentro do limite permitido | ✅ FEITO |
+| CT-068 | 3. Planos de Trabalho | Permitir cadastro até o limite de 4 planos | ✅ FEITO |
+| CT-069 | 3. Planos de Trabalho | Rejeitar adição acima do limite de planos | ✅ FEITO |
+| CT-070 | 1. Adição de Membro | Rejeitar membro com CPF inválido | ✅ FEITO |
+| CT-071 | 1. Adição de Membro | Aceitar membro com CPF válido e único | ✅ FEITO |
+| CT-072 | 1. Adição de Membro | Rejeitar adição de membro com CPF já cadastrado | ✅ FEITO |
+| CT-073 | 4. Listagem | Listar membros da equipe com sucesso | ✅ FEITO |
 ### Issue 5 – Listagem de Projetos para Perfis Administrativos (20 Casos)
-
 | ID | Seção | Título | Status |
 | :--- | :--- | :--- | :--- |
-| CT-074 | 1. Controle de Acesso e Visibilidade | Admin Geral visualiza todos os projetos sem restrição | PENDENTE |
-| CT-075 | 1. Controle de Acesso e Visibilidade | Gestor/Diretor visualiza apenas projetos do próprio Campus | PENDENTE |
-| CT-076 | 1. Controle de Acesso e Visibilidade | Gestor/Diretor não visualiza projetos de outros Campi | PENDENTE |
-| CT-077 | 1. Controle de Acesso e Visibilidade | Gestor/Diretor visualiza apenas status pertinentes à sua etapa | PENDENTE |
-| CT-078 | 1. Controle de Acesso e Visibilidade | Rejeitar acesso a projeto de outro Campus via manipulação de URL (IDOR) | PENDENTE |
-| CT-079 | 1. Controle de Acesso e Visibilidade | Rejeitar acesso de perfil sem permissão administrativa | PENDENTE |
-| CT-080 | 2. Filtros - Admin Geral | Filtrar projetos por Edital | PENDENTE |
-| CT-081 | 2. Filtros - Admin Geral | Filtrar projetos por Campus | PENDENTE |
-| CT-082 | 2. Filtros - Admin Geral | Filtrar projetos por Área | PENDENTE |
-| CT-083 | 2. Filtros - Admin Geral | Filtrar projetos por Status | PENDENTE |
-| CT-084 | 2. Filtros - Admin Geral | Filtrar projetos combinando múltiplos critérios | PENDENTE |
-| CT-085 | 2. Filtros - Admin Geral | Retornar lista vazia para combinação de filtros sem resultado | PENDENTE |
-| CT-086 | 2. Filtros - Admin Geral | Limpar filtros aplicados | PENDENTE |
-| CT-087 | 3. Filtros - Gestor/Diretor | Ocultar/travar filtro de Campus para Gestor/Diretor | PENDENTE |
-| CT-088 | 3. Filtros - Gestor/Diretor | Restringir opções do filtro de Status à etapa do Gestor/Diretor | PENDENTE |
-| CT-089 | 4. Download de Arquivos | Admin Geral baixa anexo de projeto do qual não é dono | PENDENTE |
-| CT-090 | 4. Download de Arquivos | Gestor/Diretor baixa anexo e plano de projeto do seu Campus sem ser dono | PENDENTE |
-| CT-091 | 4. Download de Arquivos | Rejeitar download de arquivo de projeto fora do escopo via manipulação de URL (IDOR) | PENDENTE |
-| CT-092 | 4. Download de Arquivos | Desabilitar botão de download quando projeto não possui arquivo | PENDENTE |
-| CT-093 | 5. Estado Vazio | Exibir lista vazia para Gestor sem projetos no escopo | PENDENTE |
+| CT-074 | 1. Controle de Acesso e Visibilidade | Admin Geral visualiza todos os projetos sem restrição | ✅ FEITO |
+| CT-075 | 1. Controle de Acesso e Visibilidade | Gestor/Diretor visualiza apenas projetos do próprio Campus | ✅ FEITO |
+| CT-076 | 1. Controle de Acesso e Visibilidade | Gestor/Diretor não visualiza projetos de outros Campi | ✅ FEITO |
+| CT-077 | 1. Controle de Acesso e Visibilidade | Gestor/Diretor visualiza apenas status pertinentes à sua etapa | ✅ FEITO |
+| CT-078 | 1. Controle de Acesso e Visibilidade | Rejeitar acesso a projeto de outro Campus via manipulação de URL (IDOR) | ✅ FEITO |
+| CT-079 | 1. Controle de Acesso e Visibilidade | Rejeitar acesso de perfil sem permissão administrativa | ✅ FEITO |
+| CT-080 | 2. Filtros - Admin Geral | Filtrar projetos por Edital | ✅ FEITO |
+| CT-081 | 2. Filtros - Admin Geral | Filtrar projetos por Campus | ✅ FEITO |
+| CT-082 | 2. Filtros - Admin Geral | Filtrar projetos por Área | ✅ FEITO |
+| CT-083 | 2. Filtros - Admin Geral | Filtrar projetos por Status | ✅ FEITO |
+| CT-084 | 2. Filtros - Admin Geral | Filtrar projetos combinando múltiplos critérios | ✅ FEITO |
+| CT-085 | 2. Filtros - Admin Geral | Retornar lista vazia para combinação de filtros sem resultado | ✅ FEITO |
+| CT-086 | 2. Filtros - Admin Geral | Limpar filtros aplicados | ✅ FEITO |
+| CT-087 | 3. Filtros - Gestor/Diretor | Ocultar/travar filtro de Campus para Gestor/Diretor | ✅ FEITO |
+| CT-088 | 3. Filtros - Gestor/Diretor | Restringir opções do filtro de Status à etapa do Gestor/Diretor | ✅ FEITO |
+| CT-089 | 4. Download de Arquivos | Admin Geral baixa anexo de projeto do qual não é dono | ✅ FEITO |
+| CT-090 | 4. Download de Arquivos | Gestor/Diretor baixa anexo e plano de projeto do seu Campus sem ser dono | ✅ FEITO |
+| CT-091 | 4. Download de Arquivos | Rejeitar download de arquivo de projeto fora do escopo via manipulação de URL (IDOR) | ✅ FEITO |
+| CT-092 | 4. Download de Arquivos | Desabilitar botão de download quando projeto não possui arquivo | ✅ FEITO |
+| CT-093 | 5. Estado Vazio | Exibir lista vazia para Gestor sem projetos no escopo | ✅ FEITO |
